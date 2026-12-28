@@ -1,9 +1,9 @@
 {
  "app": "netmon",
- "version": "1.1.1",
+ "version": "1.1.2",
  "date": "2026-12-28",
- "file": "netmon-1.1.1.bin",
- "size": 325509,
- "sha256": "bb2a061821b1adae8dd33980a109b12e3c044e302d419ee7a4474645c18ed205",
- "notes": "Փորձնական թարմացում"
+ "file": "netmon-1.1.2.bin",
+ "size": 1257811,
+ "sha256": "d60979536e69329049124fb52f0a84073f4bde329d7bbbd0f3c82b753f7b2482",
+ "notes": "Անսահման դաշտ, լիցենզիա"
 }
