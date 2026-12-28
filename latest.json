@@ -1,9 +1,9 @@
 {
  "app": "netmon",
- "version": "1.1.3",
+ "version": "1.1.4",
  "date": "2026-12-28",
- "file": "netmon-1.1.3.bin",
- "size": 1258152,
- "sha256": "7fc25bc7f6d0bdf7f1e4c9f07407bfb14d212411935b4b6b693e7a33b309621d",
- "notes": "Նոր կարգավորումներ, օֆիսը հանված է"
+ "file": "netmon-1.1.4.bin",
+ "size": 1258834,
+ "sha256": "7b23e89bce96da439193cb1e824302570f85c0c871ed16d400662bab8fa3755a",
+ "notes": "Սխեման ամբողջ էկրանով"
 }
