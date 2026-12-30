@@ -1,9 +1,9 @@
 {
  "app": "netmon",
- "version": "1.1.4",
- "date": "2026-12-28",
- "file": "netmon-1.1.4.bin",
- "size": 1258834,
- "sha256": "7b23e89bce96da439193cb1e824302570f85c0c871ed16d400662bab8fa3755a",
- "notes": "Սխեման ամբողջ էկրանով"
+ "version": "1.1.8",
+ "date": "2026-12-30",
+ "file": "netmon-1.1.8.bin",
+ "size": 1609839,
+ "sha256": "63da43632dade45fade92d294e549bc737aa05fd804bcab1127aed31a54bb451",
+ "notes": "Պորտերի ընթերցում SNMP-ով, SFP պորտեր, սարքերի նոր տեսք"
 }
