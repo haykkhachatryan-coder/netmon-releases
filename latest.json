@@ -1,9 +1,9 @@
 {
  "app": "netmon",
- "version": "1.1.9",
- "date": "2026-12-30",
- "file": "netmon-1.1.9.bin",
- "size": 1610878,
- "sha256": "be9c8976ea73df74473f0f92dcad00fdd95414c95a684a57d490ec2ae06d2a02",
- "notes": "Մալուխը հասնում է մինչև պորտը, նոր մասնաճյուղի պարզ ձև"
+ "version": "1.1.11",
+ "date": "2026-12-31",
+ "file": "netmon-1.1.11.bin",
+ "size": 1621119,
+ "sha256": "00d23c40261e17adac78decc762a34601a8f3ba03833efbd0d273bb7ee9e03cf",
+ "notes": "Bug fix"
 }
