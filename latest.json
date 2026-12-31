@@ -1,9 +1,9 @@
 {
  "app": "netmon",
- "version": "1.1.11",
+ "version": "1.1.12",
  "date": "2026-12-31",
- "file": "netmon-1.1.11.bin",
- "size": 1621119,
- "sha256": "00d23c40261e17adac78decc762a34601a8f3ba03833efbd0d273bb7ee9e03cf",
- "notes": "Bug fix"
+ "file": "netmon-1.1.12.bin",
+ "size": 1786510,
+ "sha256": "978cf29877c3fbf0471dde1dca4b5d04d6265730a9178454e73ec1fa043c83b4",
+ "notes": "Սարքերի IP-ի և մոդելի որոնում"
 }
