@@ -1,9 +1,9 @@
 {
  "app": "netmon",
- "version": "1.1.13",
+ "version": "1.1.14",
  "date": "2026-12-31",
- "file": "netmon-1.1.13.bin",
- "size": 1788944,
- "sha256": "7b2a535d1aa7e64ee1659486ca62dc19b1cf4db81a6a19ed74ccbe85f59e9c8f",
- "notes": "Սարքի ավելացում և պորտերի ընթերցում մեկ քայլով"
+ "file": "netmon-1.1.14.bin",
+ "size": 1791265,
+ "sha256": "88a3a2cb9c9d49a0f12b3056d8639de878b6cb7f3791ac4ec4e975e77b0aeca8",
+ "notes": "Պորտերի ընթերցման ընթացքը երևում է"
 }
